@@ -26,6 +26,30 @@
   "episodes": [
     {
       "feed": "open-line",
+      "title": "Monday Nov 30th",
+      "published": "2026-11-30T18:33:26Z",
+      "url": "https://www.spreaker.com/episode/monday-nov-30th--76705337"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST NOVEMBER 30: Hidden Halifax Gems, The Home Alone Sundae & Stores That Stress You Out",
+      "published": "2026-11-30T13:39:14Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-november-30-hidden-halifax-gems-the-home-alone-sundae-stores-that-stress-you-out"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "You Can Now Get A Home Alone 2 Plaza-Inspired Sundae In Halifax & It's Ridiculously Extravagant",
+      "published": "2026-11-30T10:40:28Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/you-can-now-get-a-home-alone-2-plaza-inspired-sundae-in-halifax-its-ridiculously-extravagant"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-11-30T09:00:00Z",
+      "url": "https://player.autopod.xyz/1568933"
+    },
+    {
+      "feed": "open-line",
       "title": "Friday Nov 27th",
       "published": "2026-11-27T17:12:52Z",
       "url": "https://www.spreaker.com/episode/friday-nov-27th--76646683"
@@ -181,18 +205,6 @@
       "url": "https://www.spreaker.com/episode/thursday-nov-19th--76467912"
     },
     {
-      "feed": "move-mornings",
-      "title": "PODCAST NOVEMBER 19: Childhood Video Games,. The Airport & Christmas Decor Arguments",
-      "published": "2026-11-19T14:28:23Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-november-19-childhood-video-games-the-airport-christmas-decor-arguments"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "Two Halifax Food Favourites Are Joining Forces & People Are SO Excited!",
-      "published": "2026-11-19T12:00:26Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/two-halifax-food-favourites-are-joining-forces-people-are-so-excited"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-11-19T09:00:00Z",
@@ -281,18 +293,6 @@
       "title": "Monday Nov 9th",
       "published": "2026-11-09T17:15:25Z",
       "url": "https://www.spreaker.com/episode/monday-nov-9th--76269982"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-09T09:00:00Z",
-      "url": "https://player.autopod.xyz/1541631"
-    },
-    {
-      "feed": "open-line",
-      "title": "Friday Nov 6th",
-      "published": "2026-11-06T17:05:32Z",
-      "url": "https://www.spreaker.com/episode/friday-nov-6th--76214717"
     }
   ]
 }
