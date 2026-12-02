@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-12-01",
+  "retrieved": "2026-12-02",
   "feeds": {
     "chma-news": {
       "title": "CHMA News",
@@ -24,6 +24,30 @@
     }
   },
   "episodes": [
+    {
+      "feed": "open-line",
+      "title": "Wednesday Dec 2nd",
+      "published": "2026-12-02T16:47:40Z",
+      "url": "https://www.spreaker.com/episode/wednesday-dec-2nd--76778048"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER: Pizza Corner, Stuff A Bus & Movies That Didn't Age Well",
+      "published": "2026-12-02T13:49:21Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-pizza-corner-stuff-a-bus-movies-that-didnt-age-well"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "A Pizza Corner Favourite Has Closed After 15 Years On Blowers Street In Halifax!",
+      "published": "2026-12-02T11:17:06Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/a-pizza-corner-favourite-has-closed-after-15-years-on-blowers-street-in-halifax"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-02T09:00:00Z",
+      "url": "https://player.autopod.xyz/1571562"
+    },
     {
       "feed": "open-line",
       "title": "Tuesday Dec 1st",
@@ -181,18 +205,6 @@
       "url": "https://www.spreaker.com/episode/monday-nov-23rd--76539821"
     },
     {
-      "feed": "move-mornings",
-      "title": "PODCAST NOVEMBER 23: Tacky Holiday Decor, Eggnog & What Ruined Your Christmas Photo",
-      "published": "2026-11-23T13:46:36Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-november-23-tacky-holiday-decor-eggnog-what-ruined-your-christmas-photo"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "How 2 Halifax Women Went Viral In The Best Way After Meeting A Celebrity In Their Halifax Apartment Lobby",
-      "published": "2026-11-23T12:27:18Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/how-2-halifax-women-went-viral-in-the-best-way-after-meeting-a-celebrity-in-their-halifax-apartment-lobby"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-11-23T09:00:00Z",
@@ -281,18 +293,6 @@
       "title": "CHMA News",
       "published": "2026-11-12T09:00:00Z",
       "url": "https://player.autopod.xyz/1545620"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-11T09:00:00Z",
-      "url": "https://player.autopod.xyz/1544296"
-    },
-    {
-      "feed": "open-line",
-      "title": "Tuesday Nov 10th",
-      "published": "2026-11-10T17:17:16Z",
-      "url": "https://www.spreaker.com/episode/tuesday-nov-10th--76287820"
     }
   ]
 }
