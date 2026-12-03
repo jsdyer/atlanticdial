@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-24",
+  "reviewed": "2026-12-02",
   "stations": {
     "seaside": {
       "name": "Seaside FM",
@@ -346,10 +346,10 @@
           "days": [
             0
           ],
-          "start": "14:00",
-          "end": "14:30",
+          "start": "13:00",
+          "end": "13:30",
           "sourceText": [
-            "Guest Inner View Sundays | 2:00 PM – 2:30 PM"
+            "Guest Inner View Sundays | 1:00 PM – 1:30 PM"
           ]
         }
       ]
