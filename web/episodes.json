@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-12-02",
+  "retrieved": "2026-12-03",
   "feeds": {
     "chma-news": {
       "title": "CHMA News",
@@ -24,6 +24,30 @@
     }
   },
   "episodes": [
+    {
+      "feed": "open-line",
+      "title": "Thursday Dec 3rd",
+      "published": "2026-12-03T16:53:45Z",
+      "url": "https://www.spreaker.com/episode/thursday-dec-3rd--76821221"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER 3: Food From Strangers, Ottawa's Woody & Erin's Mad At Christmas Lights",
+      "published": "2026-12-03T13:57:26Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-3-food-from-strangers-ottawas-woody-erins-mad-at-christmas-lights"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "We're Losing Another Beloved Restaurant In Downton Halifax After A 10 Year Run",
+      "published": "2026-12-03T12:33:04Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/were-losing-another-beloved-restaurant-in-downton-halifax-after-a-10-year-run"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-03T09:00:00Z",
+      "url": "https://player.autopod.xyz/1572896"
+    },
     {
       "feed": "open-line",
       "title": "Wednesday Dec 2nd",
@@ -181,18 +205,6 @@
       "url": "https://www.spreaker.com/episode/tuesday-nov-24th--76562715"
     },
     {
-      "feed": "move-mornings",
-      "title": "PODCAST NOVEMBER 24: Home Alone, Chores You Would Pay People To Do & Zee Vs Zed",
-      "published": "2026-11-24T13:50:11Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-november-24-home-alone-chores-you-would-pay-people-to-do-zee-vs-zed"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "Great Outdoors Comedy Festival Update: Will You Get A Refund For Your 2027 Tickets?",
-      "published": "2026-11-24T12:11:20Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/great-outdoors-comedy-festival-update-will-you-get-a-refund-for-your-2027-tickets"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-11-24T09:00:00Z",
@@ -281,18 +293,6 @@
       "title": "CHMA News",
       "published": "2026-11-13T09:00:00Z",
       "url": "https://player.autopod.xyz/1546957"
-    },
-    {
-      "feed": "open-line",
-      "title": "Thursday Nov 12th",
-      "published": "2026-11-12T17:12:44Z",
-      "url": "https://www.spreaker.com/episode/thursday-nov-12th--76319590"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-12T09:00:00Z",
-      "url": "https://player.autopod.xyz/1545620"
     }
   ]
 }
