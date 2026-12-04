@@ -26,6 +26,30 @@
   "episodes": [
     {
       "feed": "open-line",
+      "title": "Friday Dec 4th",
+      "published": "2026-12-04T17:02:37Z",
+      "url": "https://www.spreaker.com/episode/friday-dec-4th--76858079"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER 4: Peter's A Scrooge, Cookies & What You Have Zero Control Over Right Now",
+      "published": "2026-12-04T13:59:23Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-4-peters-a-scrooge-cookies-what-you-have-zero-control-over-right-now"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "The Viral McDonalds Macauley Culkin Ad Has The Most Random Newfoundland Connection & It's Amazing!",
+      "published": "2026-12-04T11:55:54Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/the-viral-mcdonalds-macauley-culkin-ad-has-the-most-random-newfoundland-connection-its-amazing"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-04T09:00:00Z",
+      "url": "https://player.autopod.xyz/1574196"
+    },
+    {
+      "feed": "open-line",
       "title": "Thursday Dec 3rd",
       "published": "2026-12-03T16:53:45Z",
       "url": "https://www.spreaker.com/episode/thursday-dec-3rd--76821221"
@@ -181,18 +205,6 @@
       "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-november-25-peters-bachelor-life-boy-dinner-cheesy-christmas-movies"
     },
     {
-      "feed": "move-mornings",
-      "title": "DUNKIN RETURNS: The 1st Dunkin Donuts Has Been Confirmed For The Maritimes In 2027",
-      "published": "2026-11-25T12:55:37Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/dunkin-returns-the-1st-dunkin-donuts-has-been-confirmed-for-the-maritimes-in-2027"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "Costco Shoppers Are NOT Happy About This Change To Their Beloved Hot Dog",
-      "published": "2026-11-25T10:53:08Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/costco-shoppers-are-not-happy-about-this-change-to-their-beloved-hot-dog"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-11-25T09:00:00Z",
@@ -281,18 +293,6 @@
       "title": "CHMA News",
       "published": "2026-11-16T09:00:00Z",
       "url": "https://player.autopod.xyz/1550862"
-    },
-    {
-      "feed": "open-line",
-      "title": "Friday Nov 13th",
-      "published": "2026-11-13T16:28:08Z",
-      "url": "https://www.spreaker.com/episode/friday-nov-13th--76340795"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-13T09:00:00Z",
-      "url": "https://player.autopod.xyz/1546957"
     }
   ]
 }
