@@ -1,3 +1,4 @@
+import {setupRadio} from "./radio.mjs";
 import {setupRecordings} from "./recordings.mjs";
 import {dateAt, dayAfter, week, onDate, ical, zoneAt} from "./schedule.mjs";
 
@@ -98,7 +99,7 @@ function renderFeature(rows, now, zone) {
     return;
   }
   const {show, station} = next;
-  const context = current ? "Scheduled now" : "Next on the dial";
+  const context = current ? "Scheduled now in your guide" : "Next in your guide";
   const when = fmt(next.start, zone, {weekday:"short", hour:"numeric", minute:"2-digit", timeZoneName:"short"});
   target.replaceChildren(node("p", context, "kicker"), node("h2", show.title),
     node("p", station.name + " · " + station.town + " · " + when, "tune"), link("Listen at " + station.name + " ↗", station.listen));
@@ -261,9 +262,9 @@ el("more-episodes").addEventListener("click", () => {
 });
 el("catch-up").hidden = true;
 selectView();
-setupRecordings();
+if (!document.documentElement.classList.contains("embedded")) setupRecordings();
 window.addEventListener("hashchange", selectView);
-loadEpisodes();
+if (!document.documentElement.classList.contains("embedded")) loadEpisodes();
 
 try {
   const res = await fetch("./schedule.json");
@@ -271,6 +272,7 @@ try {
   data = await res.json();
   const date = dayName(data.reviewed, {month:"short",day:"numeric",year:"numeric"});
   el("edition").textContent = data.shows.length + " programmes · " + Object.keys(data.stations).length + " stations · Schedules reviewed " + date;
+  setupRadio(data);
   render();
   let lastCheck = Date.now();
   function refreshAtBoundary() {
@@ -295,6 +297,10 @@ try {
   setInterval(refreshAtBoundary, 15000);
   document.addEventListener("visibilitychange", refreshAtBoundary);
 } catch {
+  el("boot").textContent = "The station guide could not load. ";
+  const retry = link("Open Atlantic Dial and try again ↗", "./#play");
+  retry.target = "_blank";
+  el("boot").append(retry);
   el("feature").textContent = "The schedule is unavailable.";
   el("summary").textContent = "Use the station links below, or reload to try the guide again.";
   el("sources").open = true;

@@ -3,9 +3,19 @@
 [Open Atlantic Dial](https://coolcode.ca/atlanticdial/) to find a radio show in Atlantic Canada, see when it airs where you live, or listen to a recent episode. The guide includes all four Atlantic provinces and both island Newfoundland and Labrador.
 
 <!-- coolcode:guide -->
-Search Nain for Labrador broadcasts, or open Field recordings and search William Riley to hear him sing in Cherry Brook. Each recording opens at its original tape cue. On demand includes two programmes about Halifax donairs.
+Turn the knob to browse Atlantic station presets and open the broadcaster’s player. Search Nain for Labrador broadcasts, or open Field recordings and search William Riley to hear him sing in Cherry Brook. Each recording opens at its original tape cue. On demand includes two programmes about Halifax donairs.
 Only currently verified station listings produce upcoming airings; unconfirmed listings are retained separately for review.
 <!-- /coolcode:guide -->
+
+## Play the radio
+
+[Turn the dial](https://coolcode.ca/atlanticdial/#play) or [start in Nain](https://coolcode.ca/atlanticdial/?station=ok#play). Drag up or right to advance, click either side of the knob, use the arrow keys, or pick a station by name. Tap the illuminated scale to find its nearest listed frequency on the selected band. Use the arrows to cross between FM, AM and online presets. The optional dial sound is a short synthesized switch click.
+
+The pointer on the knob follows the preset order. The red needle shows the published frequency within each band. Online stations have a separate WEB position. The tuner does not scan local reception. Its programme line uses selected weekly listings in station time. The complete guide below keeps your own time zone and filters.
+
+Every station links to its own listening page. On compatible stations, **Open player here** loads the publisher’s player only after a click. It can use cookies, ask for consent or be offline between broadcasts. Changing presets closes the embedded player. A separate station tab keeps playing independently. No station audio is copied or relayed by CoolCode.
+
+For the V2 gallery, use [the compact tuner](https://coolcode.ca/atlanticdial/?embed=1#play). Remove its frame or send the same-origin message `coolcode:pause` when hiding it. Presets come from `web/schedule.json`. Use the existing station ID for permanent links. Keep `frequency` in forms such as `105.9 FM`, `590 AM` or `Online`. Only add an optional frame to `players` in `web/radio.mjs` after testing the broadcaster’s own linked player on mobile. [Seaside FM](https://www.seasidefm.com/) and [VOWR](https://vowr.ca/) link directly to their stream hosts, where your browser provides the play controls. [OKâlaKatiget Society](https://oksocietyradio.com/) publishes a dedicated player that displays its own offline notice outside broadcasts. Larger players and pages that restrict embedding use the station link.
 
 ## Try the guide
 

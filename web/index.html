@@ -4,8 +4,10 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#123738">
   <meta name="description" content="{{DESCRIPTION}}">
-  <title>Atlantic Canadian Radio Schedule and Recordings · CoolCode</title>
-  <link rel="icon" href="https://coolcode.ca/favicon.svg"><link rel="stylesheet" href="./dial.css">
+  <title>Atlantic Canada Radio Tuner, Schedules and Recordings · CoolCode</title>
+  <link rel="icon" href="./radio.svg"><link rel="stylesheet" href="./dial.css">
+  <link rel="stylesheet" href="./radio.css">
+  <script>if (new URLSearchParams(location.search).get("embed")==="1") document.documentElement.classList.add("embedded");</script>
   <script type="module" src="app.mjs"></script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <meta name="application-name" content="{{TITLE}}">
@@ -16,8 +18,43 @@
 <header><div class="wrap nav"><a href="https://coolcode.ca/#media" class="brand">CoolCode<span>.ca</span></a><a href="#sources">Stations &amp; sources ↓</a></div></header>
 <main>
   <section class="mast" aria-labelledby="title"><div class="wrap mast-grid">
-    <div><h1 id="title">Atlantic Dial<span>.</span></h1><p class="deck">Find a show back home, tune in on your clock, or catch the latest episode from the station.</p></div>
-    <div class="receiver" id="feature" aria-live="off"><p>Reading the station schedules…</p></div>
+    <div class="intro"><h1 id="title">Atlantic Dial<span>.</span></h1>
+      <p class="deck">Turn the knob from Cape Breton to Labrador. Find a station, see its next listed show and listen through the broadcaster’s player.</p>
+      <a class="guide-jump" href="#listings">Browse the programme guide ↓</a>
+    </div>
+    <section id="play" aria-label="Atlantic radio tuner">
+      <p id="boot" role="status">The tuner needs JavaScript and the station guide.</p>
+      <div id="radio" hidden>
+        <div class="cabinet">
+          <div class="fascia">
+            <div class="maker"><span>Atlantic <i>Dial</i></span><span>AM &nbsp; FM &nbsp; WEB</span></div>
+            <div class="hardware">
+              <div class="grille" aria-hidden="true"></div>
+              <div class="glass">
+                <div class="readout"><strong id="frequency"></strong><span id="town"></span></div>
+                <div id="scale" aria-hidden="true"><div id="marks"></div><span class="needle"></span></div>
+              </div>
+              <div class="knob-wrap"><div id="knob" role="slider" aria-label="Tune station" aria-describedby="hint" aria-valuemin="1" tabindex="0"><div class="pointer"></div></div><span>Tuning</span></div>
+            </div>
+            <div class="controls">
+              <button type="button" id="back" aria-label="Previous station">‹</button>
+              <label><span class="sr">Station preset</span><select id="preset"></select></label>
+              <button type="button" id="forward" aria-label="Next station">›</button>
+            </div>
+          </div>
+        </div>
+        <div class="under"><span id="hint">Drag the knob, tap the scale or use the arrows.</span><label><input type="checkbox" id="clicks"> Dial sounds</label></div>
+        <div class="programme" aria-live="polite" aria-atomic="true"><h2 id="station"></h2><p id="when"></p></div>
+        <div class="listen">
+          <button type="button" id="open-player" aria-controls="player" aria-expanded="false">Open player here</button>
+          <a id="listen" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+        <div id="player"></div>
+        <p class="fine" id="player-note"></p>
+        <p class="fine">Selected weekly listings. Times can change. Stations control their players and may use cookies.</p>
+        <p class="extra"><a id="station-source" target="_blank" rel="noopener noreferrer">Station schedule ↗</a> · <a id="permalink" target="_blank" rel="noopener">Open this station in Atlantic Dial ↗</a></p>
+      </div>
+    </section>
   </div></section>
   <div class="wrap main-body">
     <nav class="views" aria-label="Browse the guide"><a href="#listings" aria-current="page">Broadcast schedule</a><a href="#catch-up">On demand</a><a href="#field-recordings">Field recordings</a></nav>
@@ -29,6 +66,7 @@
       <div class="filter-control"><label for="zone">Show times in</label><select id="zone"></select></div>
       <label class="saved-filter"><input type="checkbox" id="saved"> Saved shows</label>
     </div>
+    <div class="receiver" id="feature" aria-live="off"><p>Loading schedule…</p></div>
     <div id="days" class="days" role="group" aria-label="Guide day"></div>
     <p id="summary" class="list-summary" role="status"></p>
     <div id="list" aria-labelledby="schedule-title"></div>

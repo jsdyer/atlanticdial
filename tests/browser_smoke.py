@@ -26,6 +26,50 @@ def check_atlantic_dial(browser, url, screenshots):
     assert page.goto(url + "/atlanticdial/").status == 200
     page.get_by_role("button", name="Show all seven days").wait_for()
     page.screenshot(path=str(screenshots / "atlantic-dial-desktop.png"))
+    # Keep the test entirely offline. Opening a player is the only action
+    # that should contact a broadcaster, even inside the compact gallery.
+    radio = context.new_page()
+    radio.on("pageerror", lambda error: problems.append(str(error)))
+    requests = []
+    def intercept(route):
+        requests.append(route.request.url)
+        route.fulfill(content_type="text/html", body="<p>Station player</p>")
+    radio.route("https://**/*", intercept)
+    radio.set_viewport_size({"width":320,"height":820})
+    radio.goto(url + "/atlanticdial/?embed=1&station=cfcy#play")
+    radio.locator("#knob").wait_for()
+    assert radio.locator(".main-body").is_hidden()
+    assert radio.locator("#town").inner_text() == "Charlottetown · PEI"
+    assert radio.locator("#open-player").is_hidden()
+    assert radio.locator("#listen").get_attribute("href") == "https://player.cfcy.fm/"
+    assert radio.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    assert len(radio.locator("#preset option").all()) == len(json.loads((ROOT/"web/schedule.json").read_text())["stations"])
+    radio.locator("#knob").press("End")
+    assert radio.locator("#frequency").inner_text() == "Online"
+    radio.locator("#forward").click()
+    assert radio.locator("#frequency").inner_text() == "89.7 FM"
+    radio.locator("#scale").click(position={"x":3,"y":4})
+    assert radio.locator("#preset").input_value() == "coast"
+    box = radio.locator("#knob").bounding_box()
+    x, y = box["x"]+box["width"]/2, box["y"]+box["height"]/2
+    radio.mouse.move(x,y)
+    radio.mouse.down()
+    radio.mouse.move(x,y-16,steps=4)
+    radio.mouse.up()
+    assert radio.locator("#preset").input_value() == "cfcy"
+    radio.select_option("#preset","ok")
+    assert "?station=ok#play" in radio.locator("#permalink").get_attribute("href")
+    assert not any("oksocietyradio.com" in u for u in requests)
+    radio.screenshot(path=str(screenshots/"radio-compact.png"))
+    radio.locator("#open-player").click()
+    radio.frame_locator("#player iframe").get_by_text("Station player").wait_for()
+    assert "https://oksocietyradio.com/player.php" in requests
+    radio.evaluate("window.postMessage('coolcode:pause',location.origin)")
+    radio.locator("#player iframe").wait_for(state="detached")
+    radio.locator("#open-player").click()
+    radio.locator("#back").click()
+    assert not radio.locator("#player iframe").count()
+    radio.close()
     page.get_by_label("Province", exact=True).select_option("PEI")
     row = page.locator("article.airing").filter(has_text="Saturday Night Hoedown").first
     assert "3:00" in row.locator(".time").inner_text()

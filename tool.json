@@ -1,10 +1,13 @@
 {
   "id": "atlanticdial",
   "title": "Atlantic Dial",
-  "description": "Find Atlantic Canadian radio shows on your clock and listen to recent episodes from local stations.",
+  "description": "Turn a vintage radio dial through Atlantic Canada, open station players, find shows on your clock and explore local recordings.",
   "category": "media",
   "tags": [
     "radio",
+    "tuner",
+    "AM",
+    "FM",
     "Atlantic Canada",
     "Maritimes",
     "Halifax",
