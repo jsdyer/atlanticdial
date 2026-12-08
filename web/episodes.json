@@ -26,6 +26,30 @@
   "episodes": [
     {
       "feed": "open-line",
+      "title": "Tuesday Dec 8th",
+      "published": "2026-12-08T16:34:34Z",
+      "url": "https://www.spreaker.com/episode/tuesday-dec-8th--76925859"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER 8: Food Icks, Moon Mist & Peter Hates Erin's Tree",
+      "published": "2026-12-08T14:18:14Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-8-food-icks-moon-mist-peter-hates-erins-tree"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "Your Nova Scotia Power Bill Is About To Go Up - Here's How Much & Why",
+      "published": "2026-12-08T13:27:51Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/your-nova-scotia-power-bill-is-about-to-go-up-heres-how-much-why"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-08T09:00:00Z",
+      "url": "https://player.autopod.xyz/1579435"
+    },
+    {
+      "feed": "open-line",
       "title": "Monday Dec 7th",
       "published": "2026-12-07T17:34:57Z",
       "url": "https://www.spreaker.com/episode/monday-dec-7th--76900533"
@@ -181,12 +205,6 @@
       "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-novembe-27-what-youre-weirdly-attached-to-feelin-like-a-kid-the-friday-song"
     },
     {
-      "feed": "move-mornings",
-      "title": "Robert De Niro, Ariana Grande & Ben Stiller Are All Talking About Nova Scotia?! Robert De Niro Just Blew Our Minds!",
-      "published": "2026-11-27T10:48:16Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/robert-de-niro-ariana-grande-ben-stiller-are-all-talking-about-nova-scotia-robert-de-niro-just-blew-our-minds"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-11-27T09:00:00Z",
@@ -197,12 +215,6 @@
       "title": "Thursday Nov 26th",
       "published": "2026-11-26T17:36:22Z",
       "url": "https://www.spreaker.com/episode/thursday-nov-26th--76626776"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "PODCAST NOVEMBER 26: Places You've Never Been In The Maritimes, Gum Drop Cake & Erin's Hair",
-      "published": "2026-11-26T14:00:53Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-november-26-places-youve-never-been-in-the-maritimes-gum-drop-cake-erins-hair"
     },
     {
       "feed": "chma-news",
@@ -281,18 +293,6 @@
       "title": "CHMA News",
       "published": "2026-11-18T09:00:00Z",
       "url": "https://player.autopod.xyz/1553458"
-    },
-    {
-      "feed": "open-line",
-      "title": "Tuesday Nov 17th",
-      "published": "2026-11-17T17:18:32Z",
-      "url": "https://www.spreaker.com/episode/tuesday-nov-17th--76424088"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-17T09:00:00Z",
-      "url": "https://player.autopod.xyz/1552164"
     }
   ]
 }
