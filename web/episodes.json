@@ -26,6 +26,30 @@
   "episodes": [
     {
       "feed": "open-line",
+      "title": "Wednesday Dec 9th",
+      "published": "2026-12-09T16:34:49Z",
+      "url": "https://www.spreaker.com/episode/wednesday-dec-9th--76952224"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER 9: Messed Up Christmas Movies, Letters To Santa & Working Over The Holidays",
+      "published": "2026-12-09T13:46:28Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-9-messed-up-christmas-movies-letters-to-santa-working-over-the-holidays"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "People Are Calling This 'The Food Collab That Halifax Needed' & It's Finally Happening!",
+      "published": "2026-12-09T12:28:40Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/people-are-calling-this-the-food-collab-that-halifax-needed-its-finally-happening"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-09T09:00:00Z",
+      "url": "https://player.autopod.xyz/1580738"
+    },
+    {
+      "feed": "open-line",
       "title": "Tuesday Dec 8th",
       "published": "2026-12-08T16:34:34Z",
       "url": "https://www.spreaker.com/episode/tuesday-dec-8th--76925859"
@@ -181,12 +205,6 @@
       "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-november-30-hidden-halifax-gems-the-home-alone-sundae-stores-that-stress-you-out"
     },
     {
-      "feed": "move-mornings",
-      "title": "You Can Now Get A Home Alone 2 Plaza-Inspired Sundae In Halifax & It's Ridiculously Extravagant",
-      "published": "2026-11-30T10:40:28Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/you-can-now-get-a-home-alone-2-plaza-inspired-sundae-in-halifax-its-ridiculously-extravagant"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-11-30T09:00:00Z",
@@ -197,12 +215,6 @@
       "title": "Friday Nov 27th",
       "published": "2026-11-27T17:12:52Z",
       "url": "https://www.spreaker.com/episode/friday-nov-27th--76646683"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "PODCAST NOVEMBE 27: What You're Weirdly Attached To, Feelin' Like A Kid & THE FRIDAY SONG!",
-      "published": "2026-11-27T14:04:22Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-novembe-27-what-youre-weirdly-attached-to-feelin-like-a-kid-the-friday-song"
     },
     {
       "feed": "chma-news",
@@ -281,18 +293,6 @@
       "title": "CHMA News",
       "published": "2026-11-19T09:00:00Z",
       "url": "https://player.autopod.xyz/1554764"
-    },
-    {
-      "feed": "open-line",
-      "title": "Wednesday Nov 18th",
-      "published": "2026-11-18T18:51:05Z",
-      "url": "https://www.spreaker.com/episode/wednesday-nov-18th--76452508"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-18T09:00:00Z",
-      "url": "https://player.autopod.xyz/1553458"
     }
   ]
 }
