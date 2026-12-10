@@ -26,6 +26,30 @@
   "episodes": [
     {
       "feed": "open-line",
+      "title": "Thursday Dec 10th",
+      "published": "2026-12-10T17:55:39Z",
+      "url": "https://www.spreaker.com/episode/thursday-dec-10th--76970432"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER 10: Thrifting Christmas, Old TV Shows & Peter's Christmas Problem",
+      "published": "2026-12-10T13:44:52Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-10-thrifting-christmas-old-tv-shows-peters-christmas-problem"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "Our First Big Winter Storm Hits Nova Scotia Tomorrow - Here's What To Expect!",
+      "published": "2026-12-10T13:33:46Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/our-first-big-winter-storm-hits-nova-scotia-tomorrow-heres-what-to-expect"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-10T09:00:00Z",
+      "url": "https://player.autopod.xyz/1582045"
+    },
+    {
+      "feed": "open-line",
       "title": "Wednesday Dec 9th",
       "published": "2026-12-09T16:34:49Z",
       "url": "https://www.spreaker.com/episode/wednesday-dec-9th--76952224"
@@ -181,12 +205,6 @@
       "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-1-work-food-sullivans-pond-geese-peter-does-what-with-his-advent-calendar"
     },
     {
-      "feed": "move-mornings",
-      "title": "Will We Have A White Christmas In Halifax? Predictions Are In For Our Winter 2026/2027!",
-      "published": "2026-12-01T12:43:20Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/will-we-have-a-white-christmas-in-halifax-predictions-are-in-for-our-winter-2026-2027"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-12-01T09:00:00Z",
@@ -197,12 +215,6 @@
       "title": "Monday Nov 30th",
       "published": "2026-11-30T18:33:26Z",
       "url": "https://www.spreaker.com/episode/monday-nov-30th--76705337"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "PODCAST NOVEMBER 30: Hidden Halifax Gems, The Home Alone Sundae & Stores That Stress You Out",
-      "published": "2026-11-30T13:39:14Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-november-30-hidden-halifax-gems-the-home-alone-sundae-stores-that-stress-you-out"
     },
     {
       "feed": "chma-news",
@@ -281,18 +293,6 @@
       "title": "CHMA News",
       "published": "2026-11-20T09:00:00Z",
       "url": "https://player.autopod.xyz/1556063"
-    },
-    {
-      "feed": "open-line",
-      "title": "Thursday Nov 19th",
-      "published": "2026-11-19T18:03:09Z",
-      "url": "https://www.spreaker.com/episode/thursday-nov-19th--76467912"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-19T09:00:00Z",
-      "url": "https://player.autopod.xyz/1554764"
     }
   ]
 }
