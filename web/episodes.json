@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-12-14",
+  "retrieved": "2026-12-15",
   "feeds": {
     "chma-news": {
       "title": "CHMA News",
@@ -24,6 +24,24 @@
     }
   },
   "episodes": [
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER 15: Wrapping Presents, Christmas Lights & What Was Always In Your Stocking",
+      "published": "2026-12-15T14:37:14Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-15-wrapping-presents-christmas-lights-what-was-always-in-your-stocking"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "Flying Porter Soon? Pilots Could Go On Strike During The Busiest Travel Season Of The Year!",
+      "published": "2026-12-15T12:46:12Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/flying-porter-soon-they-could-go-on-strike-during-the-busiest-travel-season-of-the-year"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-15T09:00:00Z",
+      "url": "https://player.autopod.xyz/1588583"
+    },
     {
       "feed": "open-line",
       "title": "Monday Dec 14th",
@@ -193,12 +211,6 @@
       "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-3-food-from-strangers-ottawas-woody-erins-mad-at-christmas-lights"
     },
     {
-      "feed": "move-mornings",
-      "title": "We're Losing Another Beloved Restaurant In Downton Halifax After A 10 Year Run",
-      "published": "2026-12-03T12:33:04Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/were-losing-another-beloved-restaurant-in-downton-halifax-after-a-10-year-run"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-12-03T09:00:00Z",
@@ -209,12 +221,6 @@
       "title": "Wednesday Dec 2nd",
       "published": "2026-12-02T16:47:40Z",
       "url": "https://www.spreaker.com/episode/wednesday-dec-2nd--76778048"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "PODCAST DECEMBER: Pizza Corner, Stuff A Bus & Movies That Didn't Age Well",
-      "published": "2026-12-02T13:49:21Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-pizza-corner-stuff-a-bus-movies-that-didnt-age-well"
     },
     {
       "feed": "chma-news",
@@ -287,12 +293,6 @@
       "title": "Tuesday Nov 24th",
       "published": "2026-11-24T17:39:06Z",
       "url": "https://www.spreaker.com/episode/tuesday-nov-24th--76562715"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-24T09:00:00Z",
-      "url": "https://player.autopod.xyz/1561143"
     }
   ]
 }
