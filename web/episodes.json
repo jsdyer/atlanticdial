@@ -25,6 +25,12 @@
   },
   "episodes": [
     {
+      "feed": "open-line",
+      "title": "Tuesday Dec 15th",
+      "published": "2026-12-15T20:56:15Z",
+      "url": "https://www.spreaker.com/episode/tuesday-dec-15th--77082584"
+    },
+    {
       "feed": "move-mornings",
       "title": "PODCAST DECEMBER 15: Wrapping Presents, Christmas Lights & What Was Always In Your Stocking",
       "published": "2026-12-15T14:37:14Z",
@@ -287,12 +293,6 @@
       "title": "CHMA News",
       "published": "2026-11-25T09:00:00Z",
       "url": "https://player.autopod.xyz/1562434"
-    },
-    {
-      "feed": "open-line",
-      "title": "Tuesday Nov 24th",
-      "published": "2026-11-24T17:39:06Z",
-      "url": "https://www.spreaker.com/episode/tuesday-nov-24th--76562715"
     }
   ]
 }
