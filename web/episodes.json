@@ -26,6 +26,30 @@
   "episodes": [
     {
       "feed": "open-line",
+      "title": "Wednesday Dec 16th",
+      "published": "2026-12-16T17:44:17Z",
+      "url": "https://www.spreaker.com/episode/wednesday-dec-16th--77099158"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER 16: Christmas Potluck Crimes, Old Things That Are Cool Again & Erin's Game Show Tonight",
+      "published": "2026-12-16T14:21:52Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-16-christmas-potluck-crimes-old-things-that-are-cool-again-erins-game-show-tonight"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "Why Officials Are Suddenly Telling Canadians To Keep Cash and Paper Records at Hom",
+      "published": "2026-12-16T12:59:32Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/why-officials-are-suddenly-telling-canadians-to-keep-cash-and-paper-records-at-hom"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-16T09:00:00Z",
+      "url": "https://player.autopod.xyz/1589885"
+    },
+    {
+      "feed": "open-line",
       "title": "Tuesday Dec 15th",
       "published": "2026-12-15T20:56:15Z",
       "url": "https://www.spreaker.com/episode/tuesday-dec-15th--77082584"
@@ -193,12 +217,6 @@
       "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-4-peters-a-scrooge-cookies-what-you-have-zero-control-over-right-now"
     },
     {
-      "feed": "move-mornings",
-      "title": "The Viral McDonalds Macauley Culkin Ad Has The Most Random Newfoundland Connection & It's Amazing!",
-      "published": "2026-12-04T11:55:54Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/the-viral-mcdonalds-macauley-culkin-ad-has-the-most-random-newfoundland-connection-its-amazing"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-12-04T09:00:00Z",
@@ -209,12 +227,6 @@
       "title": "Thursday Dec 3rd",
       "published": "2026-12-03T16:53:45Z",
       "url": "https://www.spreaker.com/episode/thursday-dec-3rd--76821221"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "PODCAST DECEMBER 3: Food From Strangers, Ottawa's Woody & Erin's Mad At Christmas Lights",
-      "published": "2026-12-03T13:57:26Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-3-food-from-strangers-ottawas-woody-erins-mad-at-christmas-lights"
     },
     {
       "feed": "chma-news",
@@ -281,18 +293,6 @@
       "title": "CHMA News",
       "published": "2026-11-26T09:00:00Z",
       "url": "https://player.autopod.xyz/1563736"
-    },
-    {
-      "feed": "open-line",
-      "title": "Wednesday Nov 25th",
-      "published": "2026-11-25T18:07:44Z",
-      "url": "https://www.spreaker.com/episode/wednesday-nov-25th--76591836"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-25T09:00:00Z",
-      "url": "https://player.autopod.xyz/1562434"
     }
   ]
 }
