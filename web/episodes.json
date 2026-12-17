@@ -26,6 +26,30 @@
   "episodes": [
     {
       "feed": "open-line",
+      "title": "Thursday Dec 17th",
+      "published": "2026-12-17T19:38:02Z",
+      "url": "https://www.spreaker.com/episode/thursday-dec-17th--77119149"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER 17: Erin's Family Feud Debut, Traffic Relief & Why Peter Stinks",
+      "published": "2026-12-17T14:41:00Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-17-erins-family-feud-debut-traffic-relief-why-peter-stinks"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "Halifax Drivers Are Finally Getting Some Much-Needed Traffic Relief Next Week",
+      "published": "2026-12-17T12:55:18Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/halifax-drivers-are-finally-getting-some-much-needed-traffic-relief-next-week"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-17T09:00:00Z",
+      "url": "https://player.autopod.xyz/1591190"
+    },
+    {
+      "feed": "open-line",
       "title": "Wednesday Dec 16th",
       "published": "2026-12-16T17:44:17Z",
       "url": "https://www.spreaker.com/episode/wednesday-dec-16th--77099158"
@@ -193,12 +217,6 @@
       "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-7-peters-embarrassing-live-tv-moment-donairs-tinsel-vs-no-tinsel"
     },
     {
-      "feed": "move-mornings",
-      "title": "One Of Halifax's Most Famous Donair Spots Is Facing An Uncertain Future - Here's Why!",
-      "published": "2026-12-07T12:29:35Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/one-of-halifaxs-most-famous-donair-spots-is-facing-an-uncertain-future-heres-why"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-12-07T09:00:00Z",
@@ -209,12 +227,6 @@
       "title": "Friday Dec 4th",
       "published": "2026-12-04T17:02:37Z",
       "url": "https://www.spreaker.com/episode/friday-dec-4th--76858079"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "PODCAST DECEMBER 4: Peter's A Scrooge, Cookies & What You Have Zero Control Over Right Now",
-      "published": "2026-12-04T13:59:23Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-4-peters-a-scrooge-cookies-what-you-have-zero-control-over-right-now"
     },
     {
       "feed": "chma-news",
@@ -281,18 +293,6 @@
       "title": "CHMA News",
       "published": "2026-11-27T09:00:00Z",
       "url": "https://player.autopod.xyz/1565039"
-    },
-    {
-      "feed": "open-line",
-      "title": "Thursday Nov 26th",
-      "published": "2026-11-26T17:36:22Z",
-      "url": "https://www.spreaker.com/episode/thursday-nov-26th--76626776"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-26T09:00:00Z",
-      "url": "https://player.autopod.xyz/1563736"
     }
   ]
 }
