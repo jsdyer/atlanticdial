@@ -26,6 +26,30 @@
   "episodes": [
     {
       "feed": "open-line",
+      "title": "Monday Dec 21st",
+      "published": "2026-12-21T16:27:57Z",
+      "url": "https://www.spreaker.com/episode/monday-dec-21st--77178203"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER 21: Non-Traditional Christmas Dinners, Woody & Is Fruitcake Making A Comeback?",
+      "published": "2026-12-21T13:42:24Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-21-non-traditional-christmas-dinners-woody-is-fruitcake-making-a-comeback"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "Driving With Snow Covered Windows Can Now Cost You A Lot Of Money In Nova Scotia",
+      "published": "2026-12-21T12:09:52Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/driving-with-snow-covered-windows-can-now-cost-you-a-lot-of-money-in-nova-scotia"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-21T09:00:00Z",
+      "url": "https://player.autopod.xyz/1596414"
+    },
+    {
+      "feed": "open-line",
       "title": "Friday Dec 18th",
       "published": "2026-12-18T20:07:19Z",
       "url": "https://www.spreaker.com/episode/friday-dec-18th--77139485"
@@ -193,12 +217,6 @@
       "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-9-messed-up-christmas-movies-letters-to-santa-working-over-the-holidays"
     },
     {
-      "feed": "move-mornings",
-      "title": "People Are Calling This 'The Food Collab That Halifax Needed' & It's Finally Happening!",
-      "published": "2026-12-09T12:28:40Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/people-are-calling-this-the-food-collab-that-halifax-needed-its-finally-happening"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-12-09T09:00:00Z",
@@ -209,12 +227,6 @@
       "title": "Tuesday Dec 8th",
       "published": "2026-12-08T16:34:34Z",
       "url": "https://www.spreaker.com/episode/tuesday-dec-8th--76925859"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "PODCAST DECEMBER 8: Food Icks, Moon Mist & Peter Hates Erin's Tree",
-      "published": "2026-12-08T14:18:14Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-8-food-icks-moon-mist-peter-hates-erins-tree"
     },
     {
       "feed": "chma-news",
@@ -281,18 +293,6 @@
       "title": "CHMA News",
       "published": "2026-12-01T09:00:00Z",
       "url": "https://player.autopod.xyz/1570251"
-    },
-    {
-      "feed": "open-line",
-      "title": "Monday Nov 30th",
-      "published": "2026-11-30T18:33:26Z",
-      "url": "https://www.spreaker.com/episode/monday-nov-30th--76705337"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-11-30T09:00:00Z",
-      "url": "https://player.autopod.xyz/1568933"
     }
   ]
 }
