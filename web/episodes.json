@@ -26,6 +26,30 @@
   "episodes": [
     {
       "feed": "open-line",
+      "title": "Wednesday Dec 23rd",
+      "published": "2026-12-23T15:54:31Z",
+      "url": "https://www.spreaker.com/episode/wednesday-dec-23rd--77214076"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "PODCAST DECEMBER 23: Newfoundland Slush, Tibbs Eve & What You Can't Find This Christmas",
+      "published": "2026-12-23T13:28:45Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-23-newfoundland-slush-tibbs-eve-what-you-cant-find-this-christmas"
+    },
+    {
+      "feed": "move-mornings",
+      "title": "Krispy Kreme Opening 50 Locations In Canada: Here's What They Said About The Maritimes",
+      "published": "2026-12-23T10:42:04Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/krispy-kreme-opening-50-locations-in-canada-heres-what-they-said-about-the-maritimes"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-23T09:00:00Z",
+      "url": "https://player.autopod.xyz/1599027"
+    },
+    {
+      "feed": "open-line",
       "title": "Tuesday Dec 22nd",
       "published": "2026-12-22T18:24:04Z",
       "url": "https://www.spreaker.com/episode/tuesday-dec-22nd--77196982"
@@ -181,12 +205,6 @@
       "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-24-lazy-weekends-discontinued-food-peters-gift-from-erins-mom"
     },
     {
-      "feed": "move-mornings",
-      "title": "A Massive New Italian Dining Destination Opens This Week In Halifax & It Sounds Amazing!",
-      "published": "2026-12-14T10:40:02Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/a-massive-new-italian-dining-destination-opens-this-week-in-halifax-it-sounds-amazing"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-12-14T09:00:00Z",
@@ -209,12 +227,6 @@
       "title": "Thursday Dec 10th",
       "published": "2026-12-10T17:55:39Z",
       "url": "https://www.spreaker.com/episode/thursday-dec-10th--76970432"
-    },
-    {
-      "feed": "move-mornings",
-      "title": "PODCAST DECEMBER 10: Thrifting Christmas, Old TV Shows & Peter's Christmas Problem",
-      "published": "2026-12-10T13:44:52Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-10-thrifting-christmas-old-tv-shows-peters-christmas-problem"
     },
     {
       "feed": "chma-news",
@@ -281,18 +293,6 @@
       "title": "CHMA News",
       "published": "2026-12-03T09:00:00Z",
       "url": "https://player.autopod.xyz/1572896"
-    },
-    {
-      "feed": "open-line",
-      "title": "Wednesday Dec 2nd",
-      "published": "2026-12-02T16:47:40Z",
-      "url": "https://www.spreaker.com/episode/wednesday-dec-2nd--76778048"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-12-02T09:00:00Z",
-      "url": "https://player.autopod.xyz/1571562"
     }
   ]
 }
