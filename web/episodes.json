@@ -25,6 +25,18 @@
   },
   "episodes": [
     {
+      "feed": "move-mornings",
+      "title": "Nova Scotia: Brace For Outages On Christmas Day With 3 Weather Warnings In Effect",
+      "published": "2026-12-24T10:42:47Z",
+      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/nova-scotia-brace-for-outages-on-christmas-day-with-3-weather-warnings-in-effect"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-24T09:00:00Z",
+      "url": "https://player.autopod.xyz/1600328"
+    },
+    {
       "feed": "open-line",
       "title": "Wednesday Dec 23rd",
       "published": "2026-12-23T15:54:31Z",
@@ -199,12 +211,6 @@
       "url": "https://www.spreaker.com/episode/monday-dec-14th--77058743"
     },
     {
-      "feed": "move-mornings",
-      "title": "PODCAST DECEMBER 24: Lazy Weekends, Discontinued Food & Peter's Gift From Erin's Mom",
-      "published": "2026-12-14T13:56:41Z",
-      "url": "https://omny.fm/shows/move-mornings-with-erin-and-peter-sound-bites/podcast-december-24-lazy-weekends-discontinued-food-peters-gift-from-erins-mom"
-    },
-    {
       "feed": "chma-news",
       "title": "CHMA News",
       "published": "2026-12-14T09:00:00Z",
@@ -287,12 +293,6 @@
       "title": "Thursday Dec 3rd",
       "published": "2026-12-03T16:53:45Z",
       "url": "https://www.spreaker.com/episode/thursday-dec-3rd--76821221"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-12-03T09:00:00Z",
-      "url": "https://player.autopod.xyz/1572896"
     }
   ]
 }
