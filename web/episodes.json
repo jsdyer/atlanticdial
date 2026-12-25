@@ -25,6 +25,12 @@
   },
   "episodes": [
     {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-25T09:00:00Z",
+      "url": "https://player.autopod.xyz/1601620"
+    },
+    {
       "feed": "move-mornings",
       "title": "Nova Scotia: Brace For Outages On Christmas Day With 3 Weather Warnings In Effect",
       "published": "2026-12-24T10:42:47Z",
@@ -281,12 +287,6 @@
       "title": "Friday Dec 4th",
       "published": "2026-12-04T17:02:37Z",
       "url": "https://www.spreaker.com/episode/friday-dec-4th--76858079"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-12-04T09:00:00Z",
-      "url": "https://player.autopod.xyz/1574196"
     },
     {
       "feed": "open-line",
