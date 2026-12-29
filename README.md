@@ -5,6 +5,7 @@
 <!-- coolcode:guide -->
 Turn the knob to browse Atlantic station presets and open the broadcaster’s player. Search Nain for Labrador broadcasts, or open Field recordings and search William Riley to hear him sing in Cherry Brook. Each recording opens at its original tape cue. On demand includes two programmes about Halifax donairs.
 Only currently verified station listings produce upcoming airings; unconfirmed listings are retained separately for review.
+Tune to a station, then open **Country radio in 2007** to compare its province’s share of listening time with Canada’s. Dial Back covers radio formats from 1999 to 2007. Switch years or try another genre.
 <!-- /coolcode:guide -->
 
 ## Play the radio
@@ -55,3 +56,14 @@ This is an interim mitigation, not a scheduling guarantee: GitHub does not docum
 <!-- /schedule-reliability -->
 
 On November 24, 2026, CFCY’s Maritime Centre Stage page returned 404 and the programme was absent from its current On-Air index. Its previous listing is retained in `unconfirmedShows` in `web/schedule.json`, but is excluded from current airings until an official timetable can be verified. This records missing schedule evidence, not a claim that the programme was cancelled. The remaining station listings were rechecked.
+
+## Dial Back section
+
+[Open Dial Back](https://coolcode.ca/atlanticdial/dialback/) · [Source, inputs and refresh instructions](merged/dialback/README.md) · [Original revision](https://github.com/jsdyer/dialback/tree/8c8b22fe7d4f835913ea5d6a7c9c0534f64a5485)
+
+Maintain this section in `merged/dialback/`. The host build runs its offline build before publishing both tools together. Existing URLs under `/dialback/` redirect to the same relative paths in the section. Keep its original counter ID, saved settings and data filenames so Atlantic Dial can report the two sections separately and together. The archived repository holds earlier commits. This section has no scheduled collector.
+
+```sh
+(cd merged/dialback && node --test tests/*.test.mjs && python3 -m unittest discover -s tests && python3 scripts/build.py && python3 tests/browser_smoke.py)
+python3 scripts/build.py
+```

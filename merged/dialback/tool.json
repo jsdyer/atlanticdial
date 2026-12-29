@@ -1,0 +1,29 @@
+{
+  "id": "dialback",
+  "title": "Dial Back",
+  "description": "Tune through Canadian radio history from 1999 to 2007. Compare two audiences or play a quiz.",
+  "category": "explorers",
+  "tags": [
+    "Statistics Canada",
+    "radio",
+    "music",
+    "broadcasting",
+    "Canadian history",
+    "quiz",
+    "CBC",
+    "listening time",
+    "radio quiz",
+    "radio formats",
+    "country music",
+    "compare provinces"
+  ],
+  "icon": "radio-tower",
+  "url": "/dialback/",
+  "source": "https://github.com/jsdyer/dialback",
+  "hosting": "project",
+  "access": "browser",
+  "data_info": {
+    "mode": "snapshot",
+    "detail": "Statistics Canada tables 22-10-0099-01 and 22-10-0100-01 report radio listening time by format for people aged 12 and up. Age breakdowns cover Canada only."
+  }
+}

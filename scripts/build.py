@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 import re
 import shutil
+import subprocess
+import sys
 import tempfile
 from urllib.parse import urlsplit
 
@@ -70,6 +72,10 @@ def build(root=ROOT):
         index.write_text(page, encoding="utf-8")
         shutil.copyfile(root / "README.md", stage / "README.md")
         (stage / ".nojekyll").touch()
+        if root == ROOT and tool["id"] == "atlanticdial":
+            section = root / "merged/dialback"
+            subprocess.run([sys.executable, "scripts/build.py"], cwd=section, check=True)
+            shutil.copytree(section / "dist", stage / "dialback")
         if output.exists():
             shutil.rmtree(output)
         shutil.copytree(stage, output)

@@ -1,0 +1,41 @@
+{
+  "captured": "2026-12-24",
+  "tables": {
+    "place": {
+      "id": "22100099",
+      "groups": ["ca", "nl", "pe", "ns", "nb", "qc", "on", "mb", "sk", "ab", "bc"],
+      "sha256": "2fcdb95897950ba4bd8660f509b4464abc8681aa9ea989b9f369e4b7d8f8c9db"
+    },
+    "audience": {
+      "id": "22100100",
+      "groups": ["teens", "m18plus", "m18", "m25", "m35", "m50", "m55", "m65", "f18plus", "f18", "f25", "f35", "f50", "f55", "f65"],
+      "sha256": "89229d7c6c18570d3f3b89913cd2fef0bafc3f69fd4f4f57ae68804aede87d5f"
+    }
+  },
+  "formats": {
+    "adult": ["Adult contemporary", "Soft rock and pop aimed at adult audiences."],
+    "rock": ["Album rock", "Rock artists, deeper album tracks and less mainstream music."],
+    "cbc": ["CBC", "All English and French CBC stations, grouped by broadcaster."],
+    "contemporary": ["Contemporary", "Current hits, often Top 40 music with little talk."],
+    "country": ["Country", "Stations playing country music almost exclusively."],
+    "dance": ["Dance", "Dance music, sometimes mixed with rap and current hits."],
+    "easy": ["Easy listening", "Soft instrumentals, jazz and classics."],
+    "oldies": ["Golden oldies / rock", "Past hits, often from the previous three decades."],
+    "middle": ["Middle of the road", "Pop and soft vocals, often from before 1970."],
+    "other": ["Other formats", "Includes community, educational, ethnic, religious, travel and weather radio."],
+    "sports": ["Sports", "Sports and sports-related programming."],
+    "talk": ["Talk", "Spoken programming including news, public affairs, business and sports."],
+    "us": ["US stations", "Stations grouped by country, across US formats."]
+  },
+  "presets": [
+    ["Prairie country", "place", "sk", 2007, "country"],
+    ["Teen hits", "audience", "teens", 2007, "contemporary"],
+    ["CBC on the coast", "place", "bc", 2007, "cbc"]
+  ],
+  "pairs": [
+    ["Country", "place", "ab", 2007, "country", "ns"],
+    ["Coastal CBC", "place", "bc", 2007, "cbc", "pe"],
+    ["Teen hits", "audience", "teens", 2007, "contemporary", "f65"]
+  ],
+  "rounds": 5
+}

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-CA" data-theme="lagoon">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <title>Canadian radio listening by format and province, 1999–2007 · CoolCode</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+  {{VISIT_COUNTER}}
+</head>
+<body data-tool-id="{{TOOL_ID}}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <span><a href="https://coolcode.ca/">← CoolCode.ca</a> · <a id="parent-tool" href="/atlanticdial/">Atlantic Dial</a></span>
+    <span class="signal" aria-hidden="true"></span>
+    <a href="{{SOURCE_URL}}">Code &amp; guide</a>
+  </header>
+  <main class="wrap" id="main">
+    <div class="hero">
+      <div>
+        <h1>{{TITLE}}</h1>
+        <p class="intro">{{DESCRIPTION}}</p>
+        {{COMMITMENTS}}
+      </div>
+      <div class="modes" role="group" aria-label="Explore the archive">
+        <button id="radioMode" disabled>Radio</button>
+        <button id="versus" disabled>Compare</button>
+        <button class="play" id="play" disabled aria-label="Play a radio quiz"><i class="arrow" aria-hidden="true"></i> Quiz</button>
+      </div>
+    </div>
+    <div id="loading" role="status">Loading the radio archive…</div>
+    <noscript><p>Enable JavaScript to tune the radio. Both original tables are linked below.</p></noscript>
+    <div id="explorer" hidden>
+      <section class="controls" aria-label="Choose a listening audience">
+        <div class="switch" role="group" aria-label="Compare by">
+          <button id="place" aria-pressed="true">Provinces</button>
+          <button id="audience" aria-pressed="false">Age groups</button>
+        </div>
+        <div id="scope">
+          <select id="group" aria-label="Canada or province"></select>
+          <select id="other" aria-label="Compare with" hidden></select>
+          <select id="format" aria-label="Radio station format"></select>
+        </div>
+        <button class="plain" id="share">Copy link</button>
+        <button class="plain" id="export">↓ CSV</button>
+      </section>
+      <p id="notice" role="status"></p>
+      <div id="stereo" hidden>
+        <nav id="matchups" aria-label="Try a comparison"></nav>
+        <div class="stereo-grid">
+          <section class="panel dashboard" aria-labelledby="duo-title">
+            <div class="tabline">
+              <span class="stamp" id="scope-note"></span>
+              <select id="duo-year" aria-label="Comparison year"></select>
+            </div>
+            <h2 id="duo-title"></h2>
+            <p class="unit-line">Share of radio listening time</p>
+            <div id="meters"></div>
+            <p id="gap" role="status"></p>
+            <div id="duo-trend" aria-label="Listening shares by year"></div>
+            <p class="note" id="duo-hint">Tap a year for both shares. A dash means no entry.</p>
+            <div id="highlights" role="group" aria-label="Jump to a year by difference in shares">
+              <button id="widest"></button>
+              <button id="closest"></button>
+            </div>
+            <p class="note" id="overlap"></p>
+            <div id="duo-tools">
+              <button class="plain" id="swap">⇄ Swap</button>
+              <button class="plain" id="challenge">Copy quiz link</button>
+              <button class="link" id="duo-source">Source rows ↓</button>
+            </div>
+            <p role="status" id="challenge-result"></p>
+          </section>
+          <section class="panel spread" aria-labelledby="spread-title">
+            <div class="stamp">Listening time by format</div>
+            <h2 id="spread-title">Where do they differ most?</h2>
+            <p id="spread-note"></p>
+            <div id="sides"></div>
+            <div id="spread"></div>
+            <p class="note">Ordered by the size of the difference in percentage points. All bars in this list start at zero and use one scale.</p>
+          </section>
+        </div>
+      </div>
+      <div class="grid" id="radioView">
+        <div class="tuner">
+          <section aria-label="Radio tuner" class="radio">
+            <div class="face">
+              <div class="speaker" aria-hidden="true"><i>DB</i></div>
+              <div class="screen" aria-live="polite" aria-atomic="true">
+                <div id="location"></div>
+                <div class="reading"><strong id="value"></strong><span class="equalizer" aria-hidden="true"></span></div>
+                <div id="station"></div>
+                <small id="unit">of radio listening time</small>
+              </div>
+              <div class="hardware">
+                <div class="tuning">
+                  <div class="indicators">
+                    <strong id="year-label"></strong>
+                    <div class="keys">
+                      <button id="sound" aria-pressed="false" aria-label="Tuning clicks">Sound off</button>
+                      <button id="prev" aria-label="Previous year"><i class="arrow left"></i></button>
+                      <button id="next" aria-label="Next year"><i class="arrow"></i></button>
+                    </div>
+                  </div>
+                  <div class="rail">
+                    <div class="scale" aria-hidden="true"></div>
+                    <div id="labels" aria-hidden="true"></div>
+                    <input type="range" id="year" aria-label="Year">
+                  </div>
+                </div>
+                <div class="dial">
+                  <div id="knob" role="slider" aria-label="Turn year dial" tabindex="0"></div>
+                  <span>− Tune +</span>
+                </div>
+              </div>
+            </div>
+          </section>
+          <div class="radio-caption">
+            <span id="coverage"></span>
+            <button class="link" id="compareWith"></button>
+          </div>
+          <nav id="presets" aria-label="Radio presets"><b>Presets</b></nav>
+        </div>
+        <section class="panel chart" aria-labelledby="rank-heading">
+          <div class="tabline"><div class="stamp">Share of listening time</div><span class="badge" id="rank-year"></span></div>
+          <h2 id="rank-heading"></h2>
+          <p>Pick a format to follow it through time.</p>
+          <div id="rank" class="rank-list"></div>
+          <p class="note" id="definition"></p>
+          <button id="show-source" class="link">Check this figure ↓</button>
+        </section>
+        <section class="panel timeline" aria-labelledby="history-heading">
+          <div class="stamp">Share of listening time by year</div>
+          <h2 id="history-heading"></h2>
+          <p id="change"></p>
+          <div id="trend"></div>
+          <p class="note">Select a bar to tune to that year. A dash means there’s no published value.</p>
+        </section>
+      </div>
+      <section class="panel compare" aria-labelledby="compare-heading">
+        <div class="stamp" id="compare-type"></div>
+        <h2 id="compare-heading"></h2>
+        <p id="compare-note"></p>
+        <div id="comparison" class="rank-list"></div>
+      </section>
+      <section class="evidence" id="evidence" tabindex="-1">
+        <div class="stamp">Find this number</div>
+        <h2 id="fact"></h2>
+        <p id="source"></p>
+        <p id="pair-source" hidden></p>
+        <p><a id="selection-link">Link to this selection</a> · <a id="table-link">Statistics Canada table</a> · <a id="zip-link">Original CSV and notes (ZIP)</a></p>
+      </section>
+    </div>
+    <details id="method">
+      <summary>How did they measure listening?</summary>
+      <p>Canadians aged 12 and over kept seven-day listening diaries for BBM Bureau of Measurement. The survey ran for eight weeks in September and October. A share of 20% means 20 minutes in every 100 minutes of radio listening in that group. It tells us nothing about the number of listeners.</p>
+      <p>Try <a href="#place=sk&amp;year=2007&amp;format=country">country in Saskatchewan</a> or <a href="#audience=teens&amp;year=2007&amp;format=contemporary">contemporary music among Canadian teens</a>.</p>
+      <p>The CRTC classified stations. CBC includes English and French stations. US stations are also grouped together, whatever the music. Historical labels reflect the survey period. The provinces table covers Canada and ten provinces. The age groups come from a separate national table, with male and female categories as recorded. Adult totals overlap with the narrower age groups.</p>
+      <p>The charts start at zero and scale to the largest share in each chart. Each group’s formats add to about 100% after rounding. A published 0.0% can include a very small share. Dance has no row for 1999. Quiz questions exclude ties and missing observations.</p>
+      <p>Compare two groups in one table to see the same station format side by side. The displayed gap subtracts the lower percentage from the higher one. Each bar uses the listening time of its own group. The charts compare rounded survey estimates and cannot establish whether a difference is statistically significant. If several years share the widest or closest gap, the shortcut picks the earliest one.</p>
+      <p>The quiz awards one point per correct guess. Top format uses the provincial table. Head to head draws two provinces or two national age bands from the current table, with a different format each round. Copy quiz link turns an untied comparison into one question. It includes the groups, year and format. Guesses and scores stay in this tab.</p>
+      <p>Adapted from Statistics Canada, Radio Listening Databank,
+        <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2210009901">22-10-0099-01</a> and
+        <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2210010001">22-10-0100-01</a>.
+        Both are archived. <span id="capture"></span>
+        <a href="https://www.statcan.gc.ca/en/reference/licence">Statistics Canada Open Licence</a>.
+        CoolCode is responsible for this adaptation.</p>
+      <p>Charts, quiz answers and optional synthesized tuning sounds run in this tab. The link contains your public data selection. No recordings are used. CSV downloads include all published rows in the selected table.</p>
+    </details>
+    <!-- common-use-links -->
+  </main>
+  <footer class="wrap">Part of <a href="https://coolcode.ca/">CoolCode</a> · {{ISSUE_LINK}}</footer>
+  <dialog id="quiz" aria-labelledby="question">
+    <div class="tabline"><div class="stamp" id="round"></div><button id="close" class="plain">Close</button></div>
+    <div id="quiz-types" role="group" aria-label="Start a new game">
+      <button id="classic">Top format</button>
+      <button id="duel">Head to head</button>
+    </div>
+    <h2 id="question" tabindex="-1"></h2>
+    <p id="prompt"></p>
+    <div id="choices"></div>
+    <div role="status" id="answer"></div>
+    <div id="proof" hidden></div>
+    <button id="copy-round" class="link" hidden>Copy this question</button>
+    <span id="copy-status" role="status"></span>
+    <div class="tabline"><button id="inspect" class="plain">See chart</button><button id="advance" class="play">Next</button></div>
+  </dialog>
+</body>
+</html>

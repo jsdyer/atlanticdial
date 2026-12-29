@@ -40,6 +40,7 @@ def check_atlantic_dial(browser, url, screenshots):
     radio.locator("#knob").wait_for()
     assert radio.locator(".main-body").is_hidden()
     assert radio.locator("#town").inner_text() == "Charlottetown · PEI"
+    assert radio.get_attribute('#dial-back','href') == '/atlanticdial/dialback/#place=pe&year=2007&format=country&vs=ca'
     assert radio.locator("#open-player").is_hidden()
     assert radio.locator("#listen").get_attribute("href") == "https://player.cfcy.fm/"
     assert radio.evaluate("document.documentElement.scrollWidth <= innerWidth")
@@ -50,6 +51,7 @@ def check_atlantic_dial(browser, url, screenshots):
     assert radio.locator("#frequency").inner_text() == "89.7 FM"
     radio.locator("#scale").click(position={"x":3,"y":4})
     assert radio.locator("#preset").input_value() == "coast"
+    assert '#place=ns&' in radio.get_attribute('#dial-back','href')
     box = radio.locator("#knob").bounding_box()
     x, y = box["x"]+box["width"]/2, box["y"]+box["height"]/2
     radio.mouse.move(x,y)

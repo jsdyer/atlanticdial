@@ -1,7 +1,7 @@
 {
   "id": "atlanticdial",
   "title": "Atlantic Dial",
-  "description": "Turn a vintage radio dial through Atlantic Canada, open station players, find shows on your clock and explore local recordings.",
+  "description": "Tune in to Atlantic Canadian radio, find shows on your clock and compare what audiences across Canada listened to from 1999 to 2007.",
   "category": "media",
   "tags": [
     "radio",
@@ -25,7 +25,19 @@
     "on demand",
     "field recordings",
     "folk songs",
-    "oral history"
+    "oral history",
+    "Dial Back",
+    "dialback",
+    "Statistics Canada",
+    "broadcasting",
+    "Canadian history",
+    "quiz",
+    "CBC",
+    "listening time",
+    "radio quiz",
+    "radio formats",
+    "country music",
+    "compare provinces"
   ],
   "icon": "radio-tower",
   "url": "/atlanticdial/",
@@ -34,7 +46,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "Stations publish the broadcast times and episode feeds. Choose your time zone or search recent recordings by title.",
+    "detail": "Stations publish schedules and episode feeds. Historical audience shares come from Statistics Canada.",
     "cadence": "Daily episode imports and weekly schedule checks",
     "probes": [
       {

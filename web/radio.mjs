@@ -137,6 +137,12 @@ export function setupRadio(data) {
     $("frequency").textContent = station.frequency;
     $("town").textContent = station.town+" · "+station.province;
     $("station").textContent = station.name;
+    // The archived listening diaries identify provinces and formats, never a particular station.
+    const region = {NS:'ns', NB:'nb', PEI:'pe', NL:'nl'}[station.province];
+    const archive = $("dial-back");
+    archive.href = '/atlanticdial/dialback/' + (region ? '#place='+region+'&year=2007&format=country&vs=ca' : '');
+    archive.textContent = region ? 'Country radio in 2007 · '+station.province+' vs Canada →'
+      : 'Explore Canadian radio listening, 1999–2007 →';
     programme();
     open.hidden = !Object.hasOwn(players,id);
     $("listen").href = station.listen;
