@@ -26,6 +26,18 @@
   "episodes": [
     {
       "feed": "open-line",
+      "title": "Thursday Dec 31st",
+      "published": "2026-12-31T16:12:28Z",
+      "url": "https://www.spreaker.com/episode/thursday-dec-31st--77327214"
+    },
+    {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2026-12-31T09:00:00Z",
+      "url": "https://player.autopod.xyz/1609348"
+    },
+    {
+      "feed": "open-line",
       "title": "Wednesday Dec 30th",
       "published": "2026-12-30T17:22:59Z",
       "url": "https://www.spreaker.com/episode/wednesday-dec-30th--77314580"
@@ -271,12 +283,6 @@
       "url": "https://www.spreaker.com/episode/thursday-dec-10th--76970432"
     },
     {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-12-10T09:00:00Z",
-      "url": "https://player.autopod.xyz/1582045"
-    },
-    {
       "feed": "open-line",
       "title": "Wednesday Dec 9th",
       "published": "2026-12-09T16:34:49Z",
@@ -287,12 +293,6 @@
       "title": "Tuesday Dec 8th",
       "published": "2026-12-08T16:34:34Z",
       "url": "https://www.spreaker.com/episode/tuesday-dec-8th--76925859"
-    },
-    {
-      "feed": "open-line",
-      "title": "Monday Dec 7th",
-      "published": "2026-12-07T17:34:57Z",
-      "url": "https://www.spreaker.com/episode/monday-dec-7th--76900533"
     }
   ]
 }
