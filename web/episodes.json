@@ -25,6 +25,12 @@
   },
   "episodes": [
     {
+      "feed": "chma-news",
+      "title": "CHMA News",
+      "published": "2027-01-01T09:00:00Z",
+      "url": "https://player.autopod.xyz/1610638"
+    },
+    {
       "feed": "open-line",
       "title": "Thursday Dec 31st",
       "published": "2026-12-31T16:12:28Z",
@@ -269,12 +275,6 @@
       "title": "Friday Dec 11th",
       "published": "2026-12-11T15:54:32Z",
       "url": "https://www.spreaker.com/episode/friday-dec-11th--76988304"
-    },
-    {
-      "feed": "chma-news",
-      "title": "CHMA News",
-      "published": "2026-12-11T09:00:00Z",
-      "url": "https://player.autopod.xyz/1583355"
     },
     {
       "feed": "open-line",
